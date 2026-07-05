@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-clay-400: #e08a63; /* dark-mode accent/links */
+  --color-clay-500: #cc6b44; /* light-mode: large text, icons, borders only (~3.4:1) */
+  --color-clay-700: #a34f2e; /* light-mode: body-sized links/accent text (~5.2:1) */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  /* the sticky header is 64px tall */
+  scroll-margin-top: 63px; 
+}
