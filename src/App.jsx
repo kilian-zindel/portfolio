@@ -1,6 +1,7 @@
 import './App.css'
 import { Fragment } from 'react'
-import { experience, education } from './data.js'
+import { projects, experience, education } from './data.js'
+
 
 function NavLink({sectionName, sectionId}) {
   return <a href={sectionId} className="text-stone-700 dark:text-stone-300">{sectionName}</a>
@@ -11,6 +12,37 @@ function TagList({ tags }) {
     <ul className="flex flex-wrap gap-2">
       { tags.map((tag) => <li key={tag} className="p-1 text-sm rounded-sm bg-clay-700/10 text-clay-700 dark:bg-clay-400/10 dark:text-clay-400">{tag}</li>) }
     </ul>
+  )
+}
+
+function ProjectCard({ project, featured }) {
+  return (
+    <a href={project.link || undefined} target="_blank" rel="noreferrer" className="group block">
+      {project.image
+        ? <img src={project.image} alt={project.title} className="w-full aspect-video object-cover rounded-lg" />
+        : <div role="img" aria-label={`${project.title} screenshot coming soon`} className="w-full aspect-video rounded-lg bg-stone-200 dark:bg-stone-800" />
+      }
+      <h4 className={`mt-4 group-hover:underline ${featured ? "text-2xl" : ""}`}>{project.title}</h4>
+      <p className="mt-2">{project.desc}</p>
+      <div className="mt-4">
+        <TagList tags={project.tags} />
+      </div>
+    </a>
+  )
+}
+
+function Projects() {
+  const [featured, ...rest] = projects
+  return (
+    <section id="projects" className="section-block">
+      <h2>Projects</h2>
+      <div className="mt-8 space-y-8">
+        <ProjectCard project={featured} featured />
+        <div className="grid sm:grid-cols-2 gap-8">
+          {rest.map((project) => <ProjectCard key={project.title} project={project} />)}
+        </div>
+      </div>
+    </section>
   )
 }
 
@@ -51,7 +83,7 @@ function Certification({title, dates, desc, tags, isLast}){
 }
 
 function App() {
-  return <div className="min-h-screen bg-stone-100 dark:bg-stone-900">
+  return <div className="min-h-screen">
     <header className="sticky top-0 w-full h-16 border-b border-stone-200 dark:border-stone-700">
       <div className="h-full px-4 bg-stone-100 dark:bg-stone-900 flex justify-between items-center">
         <div className="flex items-center gap-2">
@@ -82,17 +114,13 @@ function App() {
           <a className="text-clay-700 dark:text-clay-400 underline" href="#">Résumé</a>
         </div>
       </section>
-
       <section id="skills" className="section-block">
         <h2>Skills</h2>
         <div className="mt-6">
           <TagList tags={["Python", "JavaScript", "HTML/CSS", "React", "SQL", "MongoDB", "RESTful APIs", "Claude Code"]} />
         </div>
       </section>
-
-      <section id="projects" className="section-block">
-        <h2>Projects</h2>
-      </section>
+      <Projects />
       <section id="experience" className="section-block">
         <h2>Experience</h2>
         { // Work History Timeline 
@@ -117,7 +145,6 @@ function App() {
           ))
         }
       </section>
-      
       <section id="education" className="section-block">
         <h2>Education</h2>
         { // Education Timeline

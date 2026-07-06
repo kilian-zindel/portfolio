@@ -1,3 +1,32 @@
+import productConfiguratorImg from './assets/product_configurator.png'
+
+export const projects = [
+  {
+    title: "Product Configurator",
+    desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
+    tags: ["JavaScript", "RESTful APIs"],
+    image: productConfiguratorImg,
+    link: "",
+    featured: true,
+  },
+  {
+    title: "Alex K Art Portfolio",
+    desc: "A portfolio site for artist Alex K, featuring a responsive gallery with lightbox viewing and category filtering.",
+    tags: ["React", "Tailwind CSS"],
+    image: null,
+    link: "",
+    featured: false,
+  },
+  {
+    title: "Chess AI",
+    desc: "A browser-based chess engine you can play against, using minimax search with alpha-beta pruning to pick moves.",
+    tags: ["Python", "JavaScript"],
+    image: null,
+    link: "",
+    featured: false,
+  },
+]
+
 export const experience = [
   {
     org: "Symbiotic Aquaponic",
@@ -69,7 +98,7 @@ export const experience = [
         title: "Math and Physics Tutor",
         dates: "Jan 2020 - May 2021",
         bullets: [
-          "Hired directly by the center's manager after he noticed me tutoring classmates for free and scoring 95%+ on precalculus exams.",
+          "Hired directly by the center's manager after he noticed me tutoring classmates for free and saw my exam scores (scored 95%+ on every precalc exam including the final).",
           "Led individual and group tutoring sessions in math and physics, including 14 Supplemental Instruction sessions for Precalculus students, coaching them on study strategies and exam prep.",
         ],
         tags: ["Teaching", "Mentorship"],
