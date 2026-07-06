@@ -1,0 +1,94 @@
+export const experience = [
+  {
+    org: "Symbiotic Aquaponic",
+    location: "McAlester, OK (Remote)",
+    roles: [
+      {
+        title: "Software Engineer",
+        dates: "Aug 2025 - Present",
+        bullets: [
+          "Rebuilt the customer product configurator as a mobile-first v2 after diagnosing v1's mobile usability failure; leadership then asked for a repeat build for a second project.",
+          "Built a shipping/install cost estimator using the TomTom and FreightQuote APIs to compare delivery distance and carrier pricing.",
+          "Building an LLM-based tool with Claude Code to compile sales-outreach contacts from school websites.",
+        ],
+        tags: ["JavaScript", "Python", "RESTful APIs", "Claude Code"],
+      },
+      {
+        title: "Software Engineering Intern (II)",
+        dates: "Summer 2024",
+        bullets: [
+          "Shipped the customer product configurator (v1) via Wix's Velo API (live 3D preview, real-time pricing, automated quote emails), while maintaining the company's broader Wix site.",
+        ],
+        tags: ["JavaScript", "HTML/CSS", "Wix/Velo"],
+      },
+      {
+        title: "Software Engineering Intern (I)",
+        dates: "Summer 2023",
+        bullets: [
+          "Spotted inconsistencies across manual price quotes and built an automated quoting tool: ~8 options mapped to line-item pricing via conditional rules.",
+          "Spent ~2 weeks learning React Native to prototype a food-barcode scanner for reducing food waste; shelved after finding no public U.S. UPC database existed to support it.",
+        ],
+        tags: ["JavaScript", "Excel", "React Native"],
+      },
+    ],
+  },
+  {
+    org: "Contract",
+    location: "Remote",
+    roles: [
+      {
+        title: "Freelance Web Developer",
+        dates: "Apr - May 2026",
+        bullets: [
+          "Delivered Webflow updates for a small business client, including custom code changes to an existing component, on a compressed timeline — managing an unfamiliar platform under time pressure.",
+        ],
+        tags: ["Webflow", "JavaScript"],
+      },
+    ],
+  },
+  {
+    org: "Missouri University of Science and Technology, Biology Dept.",
+    location: "Rolla, MO",
+    roles: [
+      {
+        title: "Student Researcher",
+        dates: "Jul 2024 - May 2025",
+        bullets: [
+          "Migrated years of sleep-study data from inconsistent spreadsheets into a structured PostgreSQL database, writing Python scripts to clean and normalize malformed data before import.",
+          "Automated a pipeline (ORCID, PubMed, NIH Reporter APIs) to compile ~700 candidate contacts for the department's chair search.",
+        ],
+        tags: ["Python", "PostgreSQL", "RESTful APIs"],
+      },
+    ],
+  },
+  {
+    org: "St. Louis Community College, Academic Support Center",
+    location: "St. Louis, MO",
+    roles: [
+      {
+        title: "Math and Physics Tutor",
+        dates: "Jan 2020 - May 2021",
+        bullets: [
+          "Hired directly by the center's manager after he noticed me tutoring classmates for free and scoring 95%+ on precalculus exams.",
+          "Led individual and group tutoring sessions in math and physics, including 14 Supplemental Instruction sessions for Precalculus students, coaching them on study strategies and exam prep.",
+        ],
+        tags: ["Teaching", "Mentorship"],
+      },
+    ],
+  },
+]
+
+export const education = [
+  {
+    org: "Missouri University of Science and Technology",
+    location: "Rolla, MO",
+    certifications: [
+      {
+        title: "B.S. Computer Science",
+        dates: "May 2025",
+        desc: "Minor in Bioinformatics. Scored ~90th percentile on the program's end-of-degree CS assessment. Coursework weighted toward math and computer engineering.",
+        tags: ["Data Structures (C++)", "Advanced Algorithms", "Embedded Systems (C/Assembly)", "Intro to AI"],
+      },
+    ],
+  },
+]
