@@ -1,16 +1,35 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+kilianzindel.dev — a single-page portfolio site, and my first React project.
 
-Currently, two official plugins are available:
+Built with React 19, Vite, and Tailwind CSS 4. No router, no backend — it's one page, so I didn't reach for either.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Why React for this
 
-## React Compiler
+I'd shipped things in vanilla JS and Wix/Velo before this, but never React. A portfolio site is small enough to actually finish while still learning, so it doubled as the project where I picked up components, props, and JSX.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How it's put together
 
-## Expanding the Oxlint configuration
+All the content (project list, work history, education) lives in `src/data.js` as plain objects and arrays. The components in `src/components/` just render whatever shape of data they're given — nothing in there knows about "Symbiotic Aquaponic" or "Product Configurator" by name. Adding a job or a project is a data edit, not a JSX edit.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Work history and education started as two separate components (`Role` and `Certification`) that turned out to be the same layout with different content inside — a bullet list vs. a paragraph. Once I noticed that, I reshaped the education data to match the experience data (same `roles` array, `desc` always a list) and collapsed both into one `Timeline` / `TimelineItem` pair. Fewer moving parts, one place to fix layout bugs instead of two.
+
+One of those bugs: I had conditional Tailwind classes built with `&&` inside a template literal —
+
+```jsx
+className={`... ${!isOnly && "ml-1 pl-8"} ...`}
+```
+
+which looks fine but isn't. `&&` returns `false` when the left side is falsy, not an empty string, and a template literal stringifies that straight into the class list. So for every single-role entry (most of the timeline), the rendered markup literally had the word `false` sitting in `class="..."`. Harmless since no CSS rule matches it, but wrong. Fixed by switching to a ternary with an explicit `""` fallback, which is what I should've used the first time.
+
+## Running it locally
+
+```bash
+npm install
+npm run dev
+```
+
+## What's next
+
+- Real headshot / résumé link
+- Probably a project or two more once the current work ones are further along

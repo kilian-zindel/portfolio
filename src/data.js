@@ -1,29 +1,27 @@
-import productConfiguratorImg from './assets/product_configurator.png'
+import productConfiguratorImg from './assets/product_configurator_demo.png'
+import alexPortfolioImg from './assets/alex_portfolio.png'
 
 export const projects = [
   {
     title: "Product Configurator",
     desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
-    tags: ["JavaScript", "RESTful APIs"],
+    tags: ["JavaScript", "HTML/CSS", "Wix/Velo API", "REST APIs"],
     image: productConfiguratorImg,
-    link: "",
-    featured: true,
+    link: "https://symbconfiguratordemo.netlify.app/",
   },
   {
-    title: "Alex K Art Portfolio",
-    desc: "A portfolio site for artist Alex K, featuring a responsive gallery with lightbox viewing and category filtering.",
-    tags: ["React", "Tailwind CSS"],
-    image: null,
-    link: "",
-    featured: false,
+    title: "Ceramic Artist Portfolio",
+    desc: "A portfolio site for my friend Alex and her ceramics.",
+    tags: ["JavaScript", "HTML/CSS", "Python"],
+    image: alexPortfolioImg,
+    link: "https://alexceramics.art",
   },
   {
-    title: "Chess AI",
-    desc: "A browser-based chess engine you can play against, using minimax search with alpha-beta pruning to pick moves.",
-    tags: ["Python", "JavaScript"],
-    image: null,
-    link: "",
-    featured: false,
+    title: "React Portfolio Case Study",
+    desc: "This portfolio was built with React.js and TailwindCSS, hosted on netlify.",
+    tags: ["JavaScript", "React", "TailwindCSS"],
+    image: alexPortfolioImg,
+    link: "https://alexceramics.art",
   },
 ]
 
@@ -35,7 +33,7 @@ export const experience = [
       {
         title: "Software Engineer",
         dates: "Aug 2025 - Present",
-        bullets: [
+        desc: [
           "Rebuilt the customer product configurator as a mobile-first v2 after diagnosing v1's mobile usability failure; leadership then asked for a repeat build for a second project.",
           "Built a shipping/install cost estimator using the TomTom and FreightQuote APIs to compare delivery distance and carrier pricing.",
           "Building an LLM-based tool with Claude Code to compile sales-outreach contacts from school websites.",
@@ -45,7 +43,7 @@ export const experience = [
       {
         title: "Software Engineering Intern (II)",
         dates: "Summer 2024",
-        bullets: [
+        desc: [
           "Shipped the customer product configurator (v1) via Wix's Velo API (live 3D preview, real-time pricing, automated quote emails), while maintaining the company's broader Wix site.",
         ],
         tags: ["JavaScript", "HTML/CSS", "Wix/Velo"],
@@ -53,7 +51,7 @@ export const experience = [
       {
         title: "Software Engineering Intern (I)",
         dates: "Summer 2023",
-        bullets: [
+        desc: [
           "Spotted inconsistencies across manual price quotes and built an automated quoting tool: ~8 options mapped to line-item pricing via conditional rules.",
           "Spent ~2 weeks learning React Native to prototype a food-barcode scanner for reducing food waste; shelved after finding no public U.S. UPC database existed to support it.",
         ],
@@ -68,7 +66,7 @@ export const experience = [
       {
         title: "Freelance Web Developer",
         dates: "Apr - May 2026",
-        bullets: [
+        desc: [
           "Delivered Webflow updates for a small business client, including custom code changes to an existing component, on a compressed timeline — managing an unfamiliar platform under time pressure.",
         ],
         tags: ["Webflow", "JavaScript"],
@@ -82,7 +80,7 @@ export const experience = [
       {
         title: "Student Researcher",
         dates: "Jul 2024 - May 2025",
-        bullets: [
+        desc: [
           "Migrated years of sleep-study data from inconsistent spreadsheets into a structured PostgreSQL database, writing Python scripts to clean and normalize malformed data before import.",
           "Automated a pipeline (ORCID, PubMed, NIH Reporter APIs) to compile ~700 candidate contacts for the department's chair search.",
         ],
@@ -97,7 +95,7 @@ export const experience = [
       {
         title: "Math and Physics Tutor",
         dates: "Jan 2020 - May 2021",
-        bullets: [
+        desc: [
           "Hired directly by the center's manager after he noticed me tutoring classmates for free and saw my exam scores (scored 95%+ on every precalc exam including the final).",
           "Led individual and group tutoring sessions in math and physics, including 14 Supplemental Instruction sessions for Precalculus students, coaching them on study strategies and exam prep.",
         ],
@@ -111,11 +109,11 @@ export const education = [
   {
     org: "Missouri University of Science and Technology",
     location: "Rolla, MO",
-    certifications: [
+    roles: [
       {
         title: "B.S. Computer Science",
         dates: "May 2025",
-        desc: "Minor in Bioinformatics. Scored ~90th percentile on the program's end-of-degree CS assessment. Coursework weighted toward math and computer engineering.",
+        desc: ["Minor in Bioinformatics. Scored ~90th percentile on the program's end-of-degree CS assessment. Coursework weighted toward math and computer engineering."],
         tags: ["Data Structures (C++)", "Advanced Algorithms", "Embedded Systems (C/Assembly)", "Intro to AI"],
       },
     ],
