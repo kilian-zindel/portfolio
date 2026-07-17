@@ -23,6 +23,7 @@ function App() {
     </header>
 
     <main className="max-w-3xl mx-auto px-4 pb-16 md:pb-24 space-y-16 md:space-y-24">
+
       {/* HOME SECTION */}
       <section id="home" className="pt-16 md:pt-24">
         <div className="space-y-2">

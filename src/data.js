@@ -1,5 +1,8 @@
 import productConfiguratorImg from './assets/product_configurator_demo.png'
+import productConfiguratorVideo from './assets/product_configurator_demo.mp4'
 import alexPortfolioImg from './assets/alex_portfolio.png'
+import alexPortfolioVideo from './assets/alex_portfolio.mp4'
+
 
 export const projects = [
   {
@@ -7,6 +10,7 @@ export const projects = [
     desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
     tags: ["JavaScript", "HTML/CSS", "Wix/Velo API", "REST APIs"],
     image: productConfiguratorImg,
+    video: productConfiguratorVideo,
     link: "https://symbconfiguratordemo.netlify.app/",
   },
   {
@@ -14,15 +18,16 @@ export const projects = [
     desc: "A portfolio site for my friend Alex and her ceramics.",
     tags: ["JavaScript", "HTML/CSS", "Python"],
     image: alexPortfolioImg,
+    video: alexPortfolioVideo,
     link: "https://alexceramics.art",
   },
-  {
-    title: "React Portfolio Case Study",
-    desc: "This portfolio was built with React.js and TailwindCSS, hosted on netlify.",
-    tags: ["JavaScript", "React", "TailwindCSS"],
-    image: alexPortfolioImg,
-    link: "https://alexceramics.art",
-  },
+  // {
+  //   title: "React Portfolio Case Study",
+  //   desc: "This portfolio was built with React.js and TailwindCSS, hosted on netlify.",
+  //   tags: ["JavaScript", "React", "TailwindCSS"],
+  //   image: alexPortfolioImg,
+  //   link: "https://alexceramics.art",
+  // },
 ]
 
 export const experience = [
