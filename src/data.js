@@ -1,8 +1,15 @@
-import productConfiguratorImg from './assets/product_configurator_demo.png'
-import productConfiguratorVideo from './assets/product_configurator_demo.mp4'
-import alexPortfolioImg from './assets/alex_portfolio.png'
-import alexPortfolioVideo from './assets/alex_portfolio.mp4'
+import productConfiguratorImg from './assets/product_configurator_demo.webp'
+import alexPortfolioImg from './assets/alex_portfolio.webp'
 
+const productConfiguratorFrameModules = import.meta.glob('./assets/product_configurator_img_seq/*.webp', { eager: true })
+const productConfiguratorFrames = Object.keys(productConfiguratorFrameModules)
+  .sort()
+  .map((path) => productConfiguratorFrameModules[path].default)
+
+const alexPortfolioFrameModules = import.meta.glob('./assets/alex_portfolio_img_seq/*.webp', { eager: true })
+const alexPortfolioFrames = Object.keys(alexPortfolioFrameModules)
+  .sort()
+  .map((path) => alexPortfolioFrameModules[path].default)
 
 export const projects = [
   {
@@ -10,7 +17,7 @@ export const projects = [
     desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
     tags: ["JavaScript", "HTML/CSS", "Wix/Velo API", "REST APIs"],
     image: productConfiguratorImg,
-    video: productConfiguratorVideo,
+    frames: productConfiguratorFrames,
     link: "https://symbconfiguratordemo.netlify.app/",
   },
   {
@@ -18,7 +25,7 @@ export const projects = [
     desc: "A portfolio site for my friend Alex and her ceramics.",
     tags: ["JavaScript", "HTML/CSS", "Python"],
     image: alexPortfolioImg,
-    video: alexPortfolioVideo,
+    frames: alexPortfolioFrames,
     link: "https://alexceramics.art",
   },
   // {
