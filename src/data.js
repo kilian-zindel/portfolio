@@ -53,7 +53,7 @@ export const experience = [
         tags: ["JavaScript", "Python", "RESTful APIs", "Claude Code"],
       },
       {
-        title: "Software Engineering Intern (II)",
+        title: "SWE Intern (II)",
         dates: "Summer 2024",
         desc: [
           "Shipped the customer product configurator (v1) via Wix's Velo API (live 3D preview, real-time pricing, automated quote emails), while maintaining the company's broader Wix site.",
@@ -61,7 +61,7 @@ export const experience = [
         tags: ["JavaScript", "HTML/CSS", "Wix/Velo"],
       },
       {
-        title: "Software Engineering Intern (I)",
+        title: "SWE Intern (I)",
         dates: "Summer 2023",
         desc: [
           "Spotted inconsistencies across manual price quotes and built an automated quoting tool: ~8 options mapped to line-item pricing via conditional rules.",
@@ -105,7 +105,7 @@ export const experience = [
     location: "St. Louis, MO",
     roles: [
       {
-        title: "Math and Physics Tutor",
+        title: "Math & Physics Tutor",
         dates: "Jan 2020 - May 2021",
         desc: [
           "Hired directly by the center's manager after he noticed me tutoring classmates for free and saw my exam scores (scored 95%+ on every precalc exam including the final).",
