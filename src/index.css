@@ -8,49 +8,49 @@
 
 html {
   scroll-behavior: smooth;
-  @apply bg-stone-100 dark:bg-stone-900
+  @apply bg-stone-100 dark:bg-stone-900;
 }
 
 section {
   /* the sticky header is 64px tall */
-  scroll-margin-top: 63px; 
+  scroll-margin-top: 63px;
 }
 
 @layer base {
   h1 {
     /* Hero Section/Page Title "Kilian Zindel" */
-    @apply text-5xl font-bold leading-tight text-stone-900 dark:text-stone-50 
+    @apply text-5xl font-bold leading-tight text-stone-900 dark:text-stone-50;
   }
 
-  h2 { 
+  h2 {
     /* Use for section headings: "Skills" "Projects" "Education" etc. */
-    @apply text-3xl font-semibold text-stone-900 dark:text-stone-50 
+    @apply text-3xl font-semibold text-stone-900 dark:text-stone-50;
   }
 
-  h3 { 
+  h3 {
     /* Use within Experience/Education sections for Company Names and Universities/Programs */
-    @apply text-lg font-medium text-clay-700 dark:text-clay-400
+    @apply text-lg font-medium text-clay-700 dark:text-clay-400;
   }
 
-  h4 { 
+  h4 {
     /* Use for subheadings like Job Titles in Experience, Project Titles in Projects, Degree/Cert names in Education */
-    @apply text-base font-semibold text-stone-900 dark:text-stone-50 
+    @apply text-base font-semibold text-stone-900 dark:text-stone-50;
   }
 
   p {
     /* Use for paragraph text */
-    @apply max-w-prose text-base text-stone-700 dark:text-stone-300
+    @apply max-w-prose text-base text-stone-700 dark:text-stone-300;
   }
 }
 
 @layer components {
   .section-block {
-    @apply border-t border-stone-200 dark:border-stone-700 pt-8
+    @apply border-t border-stone-200 dark:border-stone-700 pt-8;
   }
   .location {
-    @apply text-base font-normal text-stone-500 dark:text-stone-400
+    @apply text-base font-normal text-stone-500 dark:text-stone-400;
   }
   .date {
-    @apply text-sm text-stone-600 dark:text-stone-400
+    @apply text-sm text-stone-600 dark:text-stone-400;
   }
 }

@@ -1,17 +1,45 @@
-import productConfiguratorImg from './assets/product_configurator_demo.webp'
-import alexPortfolioImg from './assets/alex_portfolio.webp'
+import productConfiguratorImg from "./assets/product_configurator_demo.webp";
+import alexPortfolioImg from "./assets/alex_portfolio.webp";
 
-const productConfiguratorFrameModules = import.meta.glob('./assets/product_configurator_img_seq/*.webp', { eager: true })
+export type Project = {
+  title: string;
+  desc: string;
+  tags: string[];
+  image: string;
+  frames: string[];
+  link?: string;
+}
+
+export type Role = {
+  title: string;
+  dates: string;
+  desc: string[];
+  tags: string[];
+}
+
+export type Org = {
+  org: string;
+  location: string;
+  roles: Role[];
+}
+
+const productConfiguratorFrameModules = import.meta.glob<string>(
+  "./assets/product_configurator_img_seq/*.webp",
+  { eager: true, import: "default" },
+);
 const productConfiguratorFrames = Object.keys(productConfiguratorFrameModules)
   .sort()
-  .map((path) => productConfiguratorFrameModules[path].default)
+  .map((path) => productConfiguratorFrameModules[path]);
 
-const alexPortfolioFrameModules = import.meta.glob('./assets/alex_portfolio_img_seq/*.webp', { eager: true })
+const alexPortfolioFrameModules = import.meta.glob<string>(
+  "./assets/alex_portfolio_img_seq/*.webp",
+  { eager: true, import: "default" },
+);
 const alexPortfolioFrames = Object.keys(alexPortfolioFrameModules)
   .sort()
-  .map((path) => alexPortfolioFrameModules[path].default)
+  .map((path) => alexPortfolioFrameModules[path]);
 
-export const projects = [
+export const projects: Project[] = [
   {
     title: "Product Configurator",
     desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
@@ -35,9 +63,9 @@ export const projects = [
   //   image: alexPortfolioImg,
   //   link: "https://alexceramics.art",
   // },
-]
+];
 
-export const experience = [
+export const experience: Org[] = [
   {
     org: "Symbiotic Aquaponic",
     location: "McAlester, OK (Remote)",
@@ -115,9 +143,9 @@ export const experience = [
       },
     ],
   },
-]
+];
 
-export const education = [
+export const education: Org[] = [
   {
     org: "Missouri University of Science and Technology",
     location: "Rolla, MO",
@@ -125,9 +153,16 @@ export const education = [
       {
         title: "B.S. Computer Science",
         dates: "May 2025",
-        desc: ["Minor in Bioinformatics. Scored ~90th percentile on the program's end-of-degree CS assessment. Coursework weighted toward math and computer engineering."],
-        tags: ["Data Structures (C++)", "Advanced Algorithms", "Embedded Systems (C/Assembly)", "Intro to AI"],
+        desc: [
+          "Minor in Bioinformatics. Scored ~90th percentile on the program's end-of-degree CS assessment. Coursework weighted toward math and computer engineering.",
+        ],
+        tags: [
+          "Data Structures (C++)",
+          "Advanced Algorithms",
+          "Embedded Systems (C/Assembly)",
+          "Intro to AI",
+        ],
       },
     ],
   },
-]
+];
