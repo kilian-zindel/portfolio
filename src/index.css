@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* `dark:` follows the .dark class on <html> instead of the OS setting.
+   Site is pinned to dark for now; remove the class in index.html to
+   fall back to light, or toggle it to add a theme switcher later. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-clay-400: #e08a63; /* dark-mode accent/links */
   --color-clay-500: #cc6b44; /* light-mode: large text, icons, borders only (~3.4:1) */
@@ -9,6 +14,11 @@
 html {
   scroll-behavior: smooth;
   @apply bg-stone-100 dark:bg-stone-900;
+}
+
+/* keeps native UI (scrollbars, form controls, tap highlights) dark too */
+.dark {
+  color-scheme: dark;
 }
 
 section {
