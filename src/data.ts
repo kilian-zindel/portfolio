@@ -67,6 +67,36 @@ export const projects: Project[] = [
 
 export const experience: Org[] = [
   {
+    org: "Contract",
+    location: "Remote",
+    roles: [
+      {
+        title: "Freelance Full-Stack Engineer",
+        dates: "Jun 2026 - Present",
+        desc: [
+          "Building a headless e-commerce store with Medusa: a Node.js and TypeScript backend on PostgreSQL, with a Next.js and React storefront styled with Tailwind CSS.",
+        ],
+        tags: [
+          "TypeScript",
+          "React",
+          "Next.js",
+          "Node.js",
+          "PostgreSQL",
+          "Tailwind CSS",
+          "Medusa",
+        ],
+      },
+      {
+        title: "Freelance Web Developer",
+        dates: "Apr - May 2026",
+        desc: [
+          "Delivered Webflow updates for a small business client, including custom code changes to an existing component, on a compressed timeline.",
+        ],
+        tags: ["Webflow", "JavaScript"],
+      },
+    ],
+  },
+  {
     org: "Symbiotic Aquaponic",
     location: "McAlester, OK (Remote)",
     roles: [
@@ -76,9 +106,9 @@ export const experience: Org[] = [
         desc: [
           "Rebuilt the customer product configurator as a mobile-first v2 after diagnosing v1's mobile usability failure; leadership then asked for a repeat build for a second project.",
           "Built a shipping/install cost estimator using the TomTom and FreightQuote APIs to compare delivery distance and carrier pricing.",
-          "Building an LLM-based tool with Claude Code to compile sales-outreach contacts from school websites.",
+          "Building a Python tool that uses an LLM API to find and compile sales-outreach contacts from school websites.",
         ],
-        tags: ["JavaScript", "Python", "RESTful APIs", "Claude Code"],
+        tags: ["JavaScript", "Python", "REST APIs", "LLM APIs"],
       },
       {
         title: "SWE Intern (II)",
@@ -100,20 +130,6 @@ export const experience: Org[] = [
     ],
   },
   {
-    org: "Contract",
-    location: "Remote",
-    roles: [
-      {
-        title: "Freelance Web Developer",
-        dates: "Apr - May 2026",
-        desc: [
-          "Delivered Webflow updates for a small business client, including custom code changes to an existing component, on a compressed timeline — managing an unfamiliar platform under time pressure.",
-        ],
-        tags: ["Webflow", "JavaScript"],
-      },
-    ],
-  },
-  {
     org: "Missouri University of Science and Technology, Biology Dept.",
     location: "Rolla, MO",
     roles: [
@@ -124,7 +140,7 @@ export const experience: Org[] = [
           "Migrated years of sleep-study data from inconsistent spreadsheets into a structured PostgreSQL database, writing Python scripts to clean and normalize malformed data before import.",
           "Automated a pipeline (ORCID, PubMed, NIH Reporter APIs) to compile ~700 candidate contacts for the department's chair search.",
         ],
-        tags: ["Python", "PostgreSQL", "RESTful APIs"],
+        tags: ["Python", "PostgreSQL", "REST APIs"],
       },
     ],
   },
@@ -136,7 +152,6 @@ export const experience: Org[] = [
         title: "Math & Physics Tutor",
         dates: "Jan 2020 - May 2021",
         desc: [
-          "Hired directly by the center's manager after he noticed me tutoring classmates for free and saw my exam scores (scored 95%+ on every precalc exam including the final).",
           "Led individual and group tutoring sessions in math and physics, including 14 Supplemental Instruction sessions for Precalculus students, coaching them on study strategies and exam prep.",
         ],
         tags: ["Teaching", "Mentorship"],

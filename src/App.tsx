@@ -75,7 +75,7 @@ function App() {
               kilianzindel.dev
             </div>
           </div>
-          <nav className="relative flex gap-4 md:gap-8 h-full items-center overflow-scroll scrollbar-none">
+          <nav className="relative flex gap-4 md:gap-8 h-full items-stretch overflow-scroll scrollbar-none">
             {SECTIONS.map(({ id, name, hideOnMobile }) => (
               <NavLink
                 key={id}
@@ -109,9 +109,8 @@ function App() {
             </div>
           </div>
           <p className="mt-6">
-            Full-stack generalist (JS/Python) — 3 years shipping real tools for
-            a small business: pricing logic, a customer-facing configurator,
-            automated outreach. I like owning a problem start to finish.
+            I build and ship customer-facing web apps and LLM-powered tools.
+            I'm currently building a headless e-commerce store with Medusa and Next.js. I work best on small teams where I wear many hats. I like owning a problem start to finish.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <button
@@ -140,7 +139,7 @@ function App() {
               href="/Kilian_Zindel_Resume.pdf"
               target="_blank"
             >
-              Résumé
+              Resume
             </a>
           </div>
         </section>
@@ -151,13 +150,14 @@ function App() {
           <div className="mt-6">
             <TagList
               tags={[
-                "Python",
-                "JavaScript",
-                "HTML/CSS",
+                "TypeScript",
                 "React",
-                "SQL",
-                "MongoDB",
-                "RESTful APIs",
+                "Next.js",
+                "Node.js",
+                "Python",
+                "PostgreSQL",
+                "Tailwind CSS",
+                "LLM APIs",
               ]}
             />
           </div>

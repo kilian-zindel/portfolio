@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 
 TODO.txt
+
+# Profile photos — kept local, not published
+src/assets/profile_photo/
+src/assets/profile_photo.webp
