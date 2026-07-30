@@ -122,7 +122,7 @@ function App() {
             </button>
             <a
               className="text-clay-700 dark:text-clay-400 underline"
-              href="https://www.linkedin.com/in/kilian-zindel-mst/"
+              href="https://www.linkedin.com/in/kilianzindel/"
               target="_blank"
             >
               LinkedIn
