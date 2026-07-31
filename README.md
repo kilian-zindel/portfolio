@@ -2,7 +2,7 @@
 
 Personal portfolio site. One page, no router, no backend.
 
-Stack: React 19, TypeScript, Vite, Tailwind CSS 4. Hosting: Netlify, custom domain (kilianzindel.dev).
+Stack: React.js 19, TypeScript, Vite, Tailwind CSS 4. Hosting: Netlify, custom domain (kilianzindel.dev).
 
 ## What it does
 

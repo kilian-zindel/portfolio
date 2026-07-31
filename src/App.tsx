@@ -151,7 +151,7 @@ function App() {
             <TagList
               tags={[
                 "TypeScript",
-                "React",
+                "React.js",
                 "Next.js",
                 "Node.js",
                 "Python",

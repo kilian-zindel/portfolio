@@ -57,9 +57,9 @@ export const projects: Project[] = [
     link: "https://alexceramics.art",
   },
   // {
-  //   title: "React Portfolio Case Study",
+  //   title: "React.js Portfolio Case Study",
   //   desc: "This portfolio was built with React.js and TailwindCSS, hosted on netlify.",
-  //   tags: ["JavaScript", "React", "TailwindCSS"],
+  //   tags: ["JavaScript", "React.js", "TailwindCSS"],
   //   image: alexPortfolioImg,
   //   link: "https://alexceramics.art",
   // },
@@ -74,11 +74,11 @@ export const experience: Org[] = [
         title: "Freelance Full-Stack Engineer",
         dates: "Jun 2026 - Present",
         desc: [
-          "Building a headless e-commerce store with Medusa: a Node.js and TypeScript backend on PostgreSQL, with a Next.js and React storefront styled with Tailwind CSS.",
+          "Building a headless e-commerce store with Medusa: a Node.js and TypeScript backend on PostgreSQL, with a Next.js and React.js storefront styled with Tailwind CSS.",
         ],
         tags: [
           "TypeScript",
-          "React",
+          "React.js",
           "Next.js",
           "Node.js",
           "PostgreSQL",
@@ -108,7 +108,7 @@ export const experience: Org[] = [
           "Built a shipping/install cost estimator using the TomTom and FreightQuote APIs to compare delivery distance and carrier pricing.",
           "Building a Python tool that uses an LLM API to find and compile sales-outreach contacts from school websites.",
         ],
-        tags: ["JavaScript", "Python", "REST APIs", "LLM APIs"],
+        tags: ["React.js", "TypeScript", "Python", "REST APIs", "LLM APIs"],
       },
       {
         title: "SWE Intern (II)",
