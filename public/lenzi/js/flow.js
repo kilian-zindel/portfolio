@@ -138,8 +138,8 @@ function boot() {
   requestAnimationFrame(frame);
   fsBoot(); // no Fullscreen API on a phone (iPhone): the once-only 'Add to Home Screen' note
   applyVolumes(); // v8.3 §G3: the saved volumes (audio remembers them until its first gesture)
-  // v8.3 §G1: the very first visit goes straight into the tutorial (no menu); ?tut forces it
-  if (Q.tut || (!S.profile.tutDone && !(S.profile.summers > 0) && !Q.notut && Q.seed == null)) setTimeout(() => begin(true), Q.tut ? 300 : 0);
+  // playtest 14: every visit opens on the title screen (Play on a first visit still starts the tutorial); ?tut forces it
+  if (Q.tut) setTimeout(() => begin(true), 300);
 }
 async function morningCans(evs) {
   const v = S.vis, D = lay().alp.door, rung = {};
