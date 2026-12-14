@@ -1,5 +1,6 @@
 import productConfiguratorImg from "./assets/product_configurator_demo.webp";
 import alexPortfolioImg from "./assets/alex_portfolio.webp";
+import alpSummerImg from "./assets/alp_summer.webp";
 
 export type Project = {
   title: string;
@@ -39,7 +40,23 @@ const alexPortfolioFrames = Object.keys(alexPortfolioFrameModules)
   .sort()
   .map((path) => alexPortfolioFrameModules[path]);
 
+const alpSummerFrameModules = import.meta.glob<string>(
+  "./assets/alp_summer_img_seq/*.webp",
+  { eager: true, import: "default" },
+);
+const alpSummerFrames = Object.keys(alpSummerFrameModules)
+  .sort()
+  .map((path) => alpSummerFrameModules[path]);
+
 export const projects: Project[] = [
+  {
+    title: "Alp Summer",
+    desc: "A game inspired by my hometown in Switzerland.",
+    tags: ["JavaScript", "HTML/CSS", "Claude Code"],
+    image: alpSummerImg,
+    frames: alpSummerFrames,
+    link: "https://kilianzindel.dev/alpsummer/",
+  },
   {
     title: "Product Configurator",
     desc: "Mobile-first rebuild of a customer-facing 3D product configurator with live pricing and automated quote emails.",
