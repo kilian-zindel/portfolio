@@ -210,7 +210,7 @@ function nameSubmit(name) {
   const el = nameInput(); let nm = name != null ? name : el ? el.value : '';
   nm = String(nm || '').trim() || S.profile.lastName || 'You';
   if (el) { el.style.display = 'none'; try { el.blur(); } catch (e) { } }
-  const E0 = S.summer, r = PF && PF.addScore ? PF.addScore(S.profile, { name: nm, score: E0.e.score, stars: E0.ta.stars }) : -1;
+  const u0rank = u.rank, E0 = S.summer, r = PF && PF.addScore ? PF.addScore(S.profile, { name: nm, score: E0.e.score, stars: E0.ta.stars }) : -1;
   saveProfile(); E0.rank = r; E0.named = nm;
   S.ui = null; au('sfx', 'chalk');
   if (boardOnline()) { // v8.3.3: the summer goes to the online board; the card shows its top 10 when the answer lands
@@ -218,6 +218,10 @@ function nameSubmit(name) {
     KBoard.submit(nm, E0.e.score).then(res => {
       if (!u.on) return;
       if (res && res.ok) { u.on = { state: 'ok', rows: res.top || u.on.rows }; E0.onlineRank = res.rank; u.t = now; }
+      else if (res && res.error === 'name' && S.ui === u) { // v8.3.5: a rejected name asks again (the local entry is taken back, so the retry adds it once)
+        if (E0.rank > 0 && Array.isArray(S.profile.board)) { const i = S.profile.board.findIndex(e => e && e.name === nm && e.score === E0.e.score); if (i >= 0) S.profile.board.splice(i, 1); saveProfile(); }
+        nameOpen(u0rank); S.ui.bad = 1;
+      }
       else if (res && res.error) { u.on.state = 'ok'; u.on.msg = res.error === 'name' ? 'b_name' : res.error === 'slow' ? 'b_slow' : 'b_off'; KBoard.top(10).then(l => { if (l && u.on) u.on.rows = l; }); }
       else u.on.state = 'off';
     });
@@ -228,7 +232,7 @@ function nameSubmit(name) {
 }
 function drawName(C, u) {
   ink(T('n_head'), C.x + C.w / 2, C.y + 86, 62, PAL.red, { align: 'center' });
-  ink(u.rank > 0 ? T('n_rank', u.rank) : T('n_ask'), C.x + C.w / 2, C.y + 146, 44, PAL.ink, { align: 'center' });
+  ink(u.bad ? T('n_bad') : u.rank > 0 ? T('n_rank', u.rank) : T('n_ask'), C.x + C.w / 2, C.y + 146, 44, PAL.ink, { align: 'center' });
   pline(sline(C.x + 110, C.y + 262, C.x + C.w - 110, C.y + 260), PAL.ink, 2.4, 9500);
   rowLabel(uiTargets()[0], T('ok'), 56, PAL.red, 9501, true);
   placeName();
